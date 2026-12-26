@@ -5,7 +5,7 @@ workflows:
     instance_type: mac_mini_m2
     environment:
       vars:
-        SOURCE_ZIP: MobileHub_GitHub_Upload.zip
+        SOURCE_ZIP: mobilehub-android-updated.zip.zip
         PROJECT_DIR: mobilehub-android
     scripts:
       - name: Extract Android project
