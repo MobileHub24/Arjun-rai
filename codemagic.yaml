@@ -6,7 +6,7 @@ workflows:
     environment:
       vars:
         SOURCE_ZIP: mobilehub-android-updated.zip.zip
-        PROJECT_DIR: mobilehub-android
+        PROJECT_DIR: "MobileHub_GitHub_Upload (1)/mobilehub-android"
     scripts:
       - name: Extract Android project
         script: |
