@@ -5,10 +5,13 @@ workflows:
     instance_type: linux_x2
     environment:
       vars:
+        SOURCE_ZIP: MobileHub_GitHub_Upload.zip
         PROJECT_DIR: mobilehub-android
     scripts:
-      - name: Check project files
+      - name: Extract Android project
         script: |
+          test -f "$SOURCE_ZIP"
+          unzip -o "$SOURCE_ZIP" -d .
           test -f "$PROJECT_DIR/settings.gradle"
           test -f "$PROJECT_DIR/app/build.gradle"
       - name: Build Android APK and AAB
